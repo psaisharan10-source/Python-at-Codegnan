@@ -91,7 +91,7 @@ else:
 
 
 # Check weather number is positive even or positive odd and negative even or negative odd
-
+'''
 num = int(input())
 if num >=0 and num % 2 == 0:
     print("+ve even")
@@ -102,7 +102,17 @@ elif num < 0 and num % 2 == 0:
 else:
     print("-ve odd")
 
+'''
 
+
+n = int(input())
+if n  >= 0:
+    if n % 2 == 0:
+        print("+ve even")
+    else:
+        print("+ve odd")
+else:
+    if n % 2 == 
 
 
 
